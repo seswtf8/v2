@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tactical Vision</string>
+    <string name="notification_channel_name">Screen Vision Capture</string>
+    <string name="notification_channel_desc">Captures screen frames for real-time computer vision detection and HUD overlay.</string>
+    <string name="launch_and_start">Launch &amp; Start Overlay (اجرا)</string>
+    <string name="game_not_installed">Target package is not installed on this device. Overlay started without launching game.</string>
+    <string name="overlay_permission_required">Please grant Display Over Other Apps permission first.</string>
+</resources>

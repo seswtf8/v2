@@ -1,0 +1,6 @@
+{
+  "name": "Tactical Vision",
+  "description": "Standalone Android computer-vision screen capture, target detector, and tactical HUD overlay ported from Python.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
